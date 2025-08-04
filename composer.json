@@ -1,0 +1,14 @@
+{
+  "name": "toufi/api.mail.sopnolikhiapis.com",
+  "autoload": {
+    "psr-4": {
+      "Sources\\": "sources",
+      "Controllers\\": "controllers",
+      "Includes\\": "includes",
+      "Services\\": "services"
+    }
+  },
+  "require": {
+    "phpmailer/phpmailer": "^6.8"
+  }
+}
